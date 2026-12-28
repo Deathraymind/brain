@@ -1,0 +1,44 @@
+---
+title: AI models
+generator: wikiloop
+---
+
+- [[ling3-3flash|Ling-3.3-flash]] (2026)
+- [[nemotronlabscascade3|Nemotron-Labs Cascade-3]] (2026)
+- [[museglimmer1-5|Muse Glimmer 1.5]] (2026), from ~21 GB VRAM at 4-bit
+- [[mistral5nano|Mistral 5 Nano Preview]] (2026)
+- [[mistral5flash|Mistral 5 Flash Preview]] (2026)
+- [[ternarybonsai2-5|Ternary Bonsai 2.5]] (2026), from ~19 GB VRAM at 4-bit
+- [[ling3-2air|Ling-3.2-air]] (2026)
+- [[glm5-4|GLM-5.4]] (2026)
+- [[aion1-0|Aion 1.0 Instruct]] (2026), from ~3 GB VRAM at 4-bit
+- [[qwen4|Qwen4]] (2026), from ~24 GB VRAM at 4-bit
+- [[ling3-2flash|Ling-3.2-flash]] (2026)
+- [[lfm3|LFM3]] (2026), from ~2 GB VRAM at 4-bit
+- [[nanbeige4-3|Nanbeige4.3]] (2026), from ~3 GB VRAM at 4-bit
+- [[minimaxm3-1flash|MiniMax-M3.1-Flash]] (2026)
+- [[recursiveflint|Recursive Flint]] (2026)
+- [[nemotron3-5bolt|Nemotron 3.5 Bolt]] (2026), from ~51 GB VRAM at 4-bit
+- [[minicpmv4-7|MiniCPM-V 4.7]] (2026), from ~24 GB VRAM at 4-bit
+- [[beam1-0|Beam 1.0]] (2026)
+- [[ling3-1flash|Ling-3.1-flash]] (2026)
+- [[ternarybonsai2|Ternary Bonsai 2]] (2026), from ~7 GB VRAM at 4-bit
+- [[k2horizon|K2-Horizon]] (2026), from ~3 GB VRAM at 4-bit
+- [[hy4|Hy4 preview]] (2026), from ~34 GB VRAM at 4-bit
+- [[qwen3-8flashnext|Qwen3.8-Flash-Next]] (2026), from ~35 GB VRAM at 4-bit
+- [[glm5-3flash|GLM-5.3-Flash]] (2026), from ~216 GB VRAM at 4-bit
+- [[dots3note|dots3-note preview]] (2026)
+- [[ling3-0flashvl|Ling-3.0-flash-VL]] (2026), from ~84 GB VRAM at 4-bit
+- [[ling3-0tiny|Ling-3.0-tiny]] (2026)
+- [[qwen3-8|Qwen3.8]] (2026), from ~19 GB VRAM at 4-bit
+- [[apertus1-5|Apertus 1.5]] (2026), from ~6 GB VRAM at 4-bit
+- [[nanbeige4-2|Nanbeige4.2]] (2026), from ~3 GB VRAM at 4-bit
+- [[kimik3|Kimi K3]] (2026)
+- [[lagunaxs2-1|Laguna XS 2.1]] (2026)
+- [[deepseek4pro|DeepSeek V4 Pro]] (2026)
+- [[kimik2-6|Kimi K2.6]] (2026), from ~672 GB VRAM at 4-bit
+- [[qwen3-6|Qwen 3.6]] (2026), from ~19 GB VRAM at 4-bit
+- [[qwen3-5|Qwen 3.5]] (2026), from ~4 GB VRAM at 4-bit
+- [[qwen3codernext|Qwen3-Coder-Next]] (2026)
+- [[kimik2-5|Kimi K2.5]] (2026)
+- [[lfm2-5|LFM2.5]] (2026), from ~3 GB VRAM at 4-bit
